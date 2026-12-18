@@ -1,5 +1,6 @@
 import { PROJECTS } from "../data.js";
 import Section from "./Section.jsx";
+import TechLogo from "./TechLogo.jsx";
 
 export default function Projects() {
   return (
@@ -13,7 +14,7 @@ export default function Projects() {
             <div className="project-body">
               <div className="project-head"><h3>{p.title}</h3><span className="year">{p.year}</span></div>
               <p>{p.description}</p>
-              <ul className="tags">{p.tech.map((t) => <li key={t}>{t}</li>)}</ul>
+              <ul className="tags">{p.tech.map((t) => <li key={t}><TechLogo name={t} />{t}</li>)}</ul>
               <div className="project-links">
                 {p.live && <a href={p.live} target="_blank" rel="noopener">Live ↗</a>}
                 {p.source && <a href={p.source} target="_blank" rel="noopener">Source ↗</a>}
