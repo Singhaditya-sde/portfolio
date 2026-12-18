@@ -46,7 +46,7 @@ export const PROJECTS = [
     description: "Placement portal for GEC Sheikhpura's T&P Cell. Students apply to company drives from their phones; the TPO shortlists them and shares profiles with HR through expiring links.",
     tech: ["React", "TypeScript", "Express", "PostgreSQL", "Prisma", "Tailwind"],
     live: "https://gec-tpo.vercel.app",
-    source: "#",
+    source: "https://github.com/Singhaditya-sde/portfolio",
     accent: "#2563eb",
     image: "projects/gec-placement-portal.jpg",
   },
