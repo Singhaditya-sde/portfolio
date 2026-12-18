@@ -1,5 +1,5 @@
 import { PROFILE, SOCIALS } from "../data.js";
-import Icon from "./Icon.jsx";
+import SocialLogo from "./SocialLogo.jsx";
 import Avatar from "./Avatar.jsx";
 import Section from "./Section.jsx";
 
@@ -17,7 +17,7 @@ export default function Hero({ onCopyEmail }) {
         {SOCIALS.map((s) => (
           <li key={s.name}>
             <a href={s.url} target="_blank" rel="noopener" aria-label={s.name}>
-              <Icon name={s.icon} />{s.name}
+              <SocialLogo name={s.icon} />{s.name}
             </a>
           </li>
         ))}

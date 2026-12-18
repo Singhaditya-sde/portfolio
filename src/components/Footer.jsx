@@ -1,5 +1,5 @@
 import { PROFILE, SOCIALS, EXPERIENCE } from "../data.js";
-import Icon from "./Icon.jsx";
+import SocialLogo from "./SocialLogo.jsx";
 import { RESUME_HASH } from "../hooks/useRoute.js";
 
 export default function Footer() {
@@ -22,7 +22,7 @@ export default function Footer() {
           <ul className="footer-socials">
             {SOCIALS.map((s) => (
               <li key={s.name}>
-                <a href={s.url} target="_blank" rel="noopener" aria-label={s.name}><Icon name={s.icon} /></a>
+                <a href={s.url} target="_blank" rel="noopener" aria-label={s.name}><SocialLogo name={s.icon} /></a>
               </li>
             ))}
           </ul>

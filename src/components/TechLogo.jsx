@@ -12,7 +12,7 @@ const ICONS = {
 };
 
 // Near-black brand colors vanish in dark mode, so those logos follow the text color instead.
-function logoColor(hex) {
+export function logoColor(hex) {
   const [r, g, b] = [0, 2, 4].map((i) => parseInt(hex.slice(i, i + 2), 16) / 255);
   return 0.2126 * r + 0.7152 * g + 0.0722 * b < 0.15 ? "currentColor" : `#${hex}`;
 }
