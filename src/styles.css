@@ -213,7 +213,11 @@ main section { padding: 40px 0; }
   font-family: var(--serif); font-size: 42px; font-style: italic; color: var(--fg); opacity: .85;
   transition: transform .4s ease;
 }
-.project:hover .project-thumb span { transform: scale(1.06); }
+.project-thumb img {
+  position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: top;
+  transition: transform .4s ease;
+}
+.project:hover .project-thumb span, .project:hover .project-thumb img { transform: scale(1.06); }
 .project-body { padding: 16px; display: flex; flex-direction: column; gap: 8px; flex: 1; }
 .project-head { display: flex; justify-content: space-between; align-items: baseline; }
 .project h3 { font-size: 16px; font-weight: 600; }

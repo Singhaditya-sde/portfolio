@@ -48,6 +48,7 @@ export const PROJECTS = [
     live: "https://gec-tpo.vercel.app",
     source: "#",
     accent: "#2563eb",
+    image: "projects/gec-placement-portal.jpg",
   },
   {
     title: "Echo",

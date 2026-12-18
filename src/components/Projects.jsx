@@ -7,7 +7,9 @@ export default function Projects() {
       <div className="project-grid">
         {PROJECTS.map((p) => (
           <article className="project" key={p.title}>
-            <div className="project-thumb" style={{ "--c": `${p.accent}55` }}><span>{p.title}</span></div>
+            <div className="project-thumb" style={{ "--c": `${p.accent}55` }}>
+              {p.image ? <img src={p.image} alt={`${p.title} screenshot`} loading="lazy" /> : <span>{p.title}</span>}
+            </div>
             <div className="project-body">
               <div className="project-head"><h3>{p.title}</h3><span className="year">{p.year}</span></div>
               <p>{p.description}</p>
