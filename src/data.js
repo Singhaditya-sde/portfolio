@@ -41,12 +41,13 @@ export const EXPERIENCE = [];
 
 export const PROJECTS = [
   {
-    title: "Projectly",
+    title: "GEC Placement Portal",
     year: "2026",
-    description: "AI-powered project planner that turns a brief into tasks and timelines.",
-    tech: ["Next.js", "TypeScript", "PostgreSQL", "Drizzle"],
-    live: "#", source: "#",
-    accent: "#6366f1",
+    description: "Placement portal for GEC Sheikhpura's T&P Cell. Students apply to company drives from their phones; the TPO shortlists them and shares profiles with HR through expiring links.",
+    tech: ["React", "TypeScript", "Express", "PostgreSQL", "Prisma", "Tailwind"],
+    live: "https://gec-tpo.vercel.app",
+    source: "#",
+    accent: "#2563eb",
   },
   {
     title: "Echo",
